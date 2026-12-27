@@ -11,6 +11,15 @@ This first build has the 20 levels from the design doc, swipe and arrow-key
 input, moves against par with stars, free undo and restart, and a level select.
 Art is plain shapes. There are no ads or purchases yet.
 
+## Docs and how changes are tracked
+
+- `docs/DESIGN.md`: the game design doc, with every decision so far.
+- `docs/PROGRESS.md`: what's built, what was tested, and a dated log of every
+  change.
+- `CLAUDE.md`: the rules for changing this repo. Every change is committed
+  here, with a dated entry in `docs/PROGRESS.md` in the same commit, and
+  `docs/DESIGN.md` updated when the design changes.
+
 ## Open and play it on Windows
 
 1. Download **Godot 4.3 or newer**, the standard build (not .NET), from
