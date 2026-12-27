@@ -1,0 +1,162 @@
+{
+ "1": {
+  "board": "## ## ## ## ##\n## r1 .. R1 ##\n## ## ## ## ##",
+  "par": 1,
+  "solution": "R",
+  "positions": 2,
+  "dead_end_share": 0.0,
+  "old_number": 1
+ },
+ "2": {
+  "board": "## ## ## ## ##\n## r1 ## .. ##\n## .. ## .. ##\n## .. .. R1 ##\n## ## ## ## ##",
+  "par": 2,
+  "solution": "DR",
+  "positions": 3,
+  "dead_end_share": 0.0,
+  "old_number": 2
+ },
+ "3": {
+  "board": "## ## ## ## ## ##\n## r1 .. r1 R2 ##\n## ## ## ## ## ##",
+  "par": 1,
+  "solution": "R",
+  "positions": 3,
+  "dead_end_share": 0.0,
+  "old_number": 3
+ },
+ "4": {
+  "board": "## ## ## ## ## ##\n## r1 .. .. .. ##\n## ## ## ## .. ##\n## r1 .. .. R2 ##\n## ## ## ## ## ##",
+  "par": 2,
+  "solution": "RD",
+  "positions": 5,
+  "dead_end_share": 0.0,
+  "old_number": 4
+ },
+ "5": {
+  "board": "## ## ## ## ## ##\n## .. .. .. r1 ##\n## .. R1 ## .. ##\n## ## .. .. .. ##\n## ## ## r1 R1 ##\n## ## ## ## ## ##",
+  "par": 3,
+  "solution": "LDR",
+  "positions": 28,
+  "dead_end_share": 0.79,
+  "old_number": 5
+ },
+ "6": {
+  "board": "## ## ## ## ## ##\n## .. ## R3 .. ##\n## .. .. ## .. ##\n## r1 r1 r1 .. ##\n## .. .. ## .. ##\n## ## ## ## ## ##",
+  "par": 3,
+  "solution": "RUL",
+  "positions": 28,
+  "dead_end_share": 0.79,
+  "old_number": 6
+ },
+ "7": {
+  "board": "## ## ## ## ## ## ##\n## ## ## .. ## R2 ##\n## .. ## R1 .. r1 ##\n## .. r1 .. r1 .. ##\n## .. ## .. .. ## ##\n## ## ## ## ## ## ##",
+  "par": 4,
+  "solution": "DRUL",
+  "positions": 36,
+  "dead_end_share": 0.78,
+  "old_number": 7
+ },
+ "8": {
+  "board": "## ## ## ## ## ##\n## b1 .. ## .. ##\n## .. .. .. B1 ##\n## r1 ## .. .. ##\n## R1 ## .. .. ##\n## ## ## ## ## ##",
+  "par": 3,
+  "solution": "RDR",
+  "positions": 42,
+  "dead_end_share": 0.86,
+  "old_number": 8
+ },
+ "9": {
+  "board": "## ## ## ## ## ## ##\n## r1 .. ## .. .. ##\n## .. .. .. b1 ## ##\n## .. .. .. r1 .. ##\n## ## ## ## B1 R2 ##\n## ## ## ## ## ## ##",
+  "par": 4,
+  "solution": "RDRD",
+  "positions": 69,
+  "dead_end_share": 0.86,
+  "old_number": 9
+ },
+ "10": {
+  "board": "## ## ## ## ## ## ##\n## .. .. .. r1 .. ##\n## ## ## ## .. .. ##\n## .. .. ## .. ## ##\n## B2 .. b1 .. .. ##\n## R2 .. r1 .. b1 ##\n## ## ## ## ## ## ##",
+  "par": 5,
+  "solution": "DLULD",
+  "positions": 86,
+  "dead_end_share": 0.73,
+  "old_number": 10
+ },
+ "11": {
+  "board": "## ## ## ## ## ## ##\n## .. .. r1 R1 B2 ##\n## .. .. ## ## r1 ##\n## .. .. .. .. .. ##\n## .. b2 .. ## .. ##\n## .. r1 .. .. R2 ##\n## ## ## ## ## ## ##",
+  "par": 6,
+  "solution": "URURDR",
+  "positions": 106,
+  "dead_end_share": 0.72,
+  "old_number": 12
+ },
+ "12": {
+  "board": "## ## ## ## ## ## ## ##\n## ## ## ## R4 r2 .. ##\n## ## ## .. ## .. r1 ##\n## .. .. .. r1 ## .. ##\n## .. ## .. b1 b1 .. ##\n## B2 .. ## .. ## .. ##\n## ## ## ## ## ## ## ##",
+  "par": 7,
+  "solution": "DLDRULD",
+  "positions": 122,
+  "dead_end_share": 0.8,
+  "old_number": 13
+ },
+ "13": {
+  "board": "## ## ## ## ## ##\n## R1 ## .. .. ##\n## .. ++ .. r1 ##\n## ## .. .. ## ##\n## .. .. .. .. ##\n## ## ## ## ## ##",
+  "par": 3,
+  "solution": "LLU",
+  "positions": 10,
+  "dead_end_share": 0.2,
+  "old_number": 14
+ },
+ "14": {
+  "board": "## ## ## ## ## ## ##\n## R1 .. .. .. ## ##\n## ## ## r1 .. .. ##\n## .. r1 R1 .. ## ##\n## ## ++ ## .. ++ ##\n## ## ## ## ## ## ##",
+  "par": 4,
+  "solution": "RULD",
+  "positions": 38,
+  "dead_end_share": 0.79,
+  "old_number": 15
+ },
+ "15": {
+  "board": "## ## ## ## ## ## ##\n## R1 .. y1 .. .. ##\n## ## Y1 ## r1 ## ##\n## .. ## .. .. .. ##\n## .. b1 .. .. .. ##\n## ## B1 .. .. .. ##\n## ## ## ## ## ## ##",
+  "par": 5,
+  "solution": "RULDL",
+  "positions": 133,
+  "dead_end_share": 0.75,
+  "old_number": 18
+ },
+ "16": {
+  "board": "## ## ## ## ## ## ##\n## R2 B1 .. r1 y1 ##\n## r1 ## Y1 .. .. ##\n## ## ## b1 .. .. ##\n## ## ## ## ## .. ##\n## ## ## ## ## ++ ##\n## ## ## ## ## ## ##",
+  "par": 6,
+  "solution": "ULDRUL",
+  "positions": 118,
+  "dead_end_share": 0.54,
+  "old_number": 19
+ },
+ "17": {
+  "board": "## ## ## ## ## ## ##\n## .. R3 .. r1 .. ##\n## .. ## .. .. .. ##\n## r2 .. ## ## .. ##\n## .. ## .. b1 ## ##\n## B1 .. B1 b1 .. ##\n## ## ## ## ## ## ##",
+  "par": 6,
+  "solution": "LURULD",
+  "positions": 279,
+  "dead_end_share": 0.95,
+  "old_number": 11
+ },
+ "18": {
+  "board": "## ## ## ## ## ## ##\n## .. .. .. .. ++ ##\n## ## .. B1 ## .. ##\n## .. r1 ## .. .. ##\n## .. .. .. ++ .. ##\n## b1 r1 .. ## R2 ##\n## ## ## ## ## ## ##",
+  "par": 5,
+  "solution": "RURRD",
+  "positions": 260,
+  "dead_end_share": 0.94,
+  "old_number": 16
+ },
+ "19": {
+  "board": "## ## ## ## ## ## ##\n## ++ ## .. .. .. ##\n## .. ## .. ## .. ##\n## R1 .. .. b1 ++ ##\n## .. ## R1 r1 r1 ##\n## B2 ## ## b1 .. ##\n## ## ## ## ## ## ##",
+  "par": 6,
+  "solution": "DLULDL",
+  "positions": 770,
+  "dead_end_share": 0.97,
+  "old_number": 17
+ },
+ "20": {
+  "board": "## ## ## ## ## ## ## ##\n## ## B2 .. .. .. .. ##\n## .. .. ## ## r1 ++ ##\n## b1 ## ++ r1 .. y1 ##\n## b1 ## ## Y1 .. .. ##\n## .. .. ## R3 .. r1 ##\n## ## ## ## ## ## ## ##",
+  "par": 8,
+  "solution": "UURURDDL",
+  "positions": 5716,
+  "dead_end_share": 0.22,
+  "old_number": 20
+ }
+}
